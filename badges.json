@@ -56,13 +56,13 @@
     {
       "id": "r-1080", "name": "1080p", "groupId": "gr", "isEnabled": true,
       "pattern": "(?i)^(?=.*(?:^|[\\s\\[(_.,\\-])(?:1080[pi]?|fhd|1920x1080)(?:[\\s\\)\\]_.,\\-0-9]|$))(?!.*(?:^|[\\s\\[(_.,\\-])(?:4k|2160[pi]?|uhd|3840x2160)(?:[\\s\\)\\]_.,\\-0-9]|$))",
-      "imageURL": "https://files.catbox.moe/oq3p53.png",
+      "imageURL": "https://raw.githubusercontent.com/LaughingStorm-cloud/ColorfulAndConcise/refs/heads/main/images/1080p.png",
       "tagColor": "#000000", "borderColor": "#2EB853", "textColor": "#FFFFFF", "tagStyle": "bordered", "type": "filter"
     },
     {
       "id": "r-720", "name": "720p", "groupId": "gr", "isEnabled": true,
       "pattern": "(?i)^(?=.*(?:^|[\\s\\[(_.,\\-])(?:720[pi]?|hd|1280x720)(?:[\\s\\)\\]_.,\\-0-9]|$))(?!.*(?:^|[\\s\\[(_.,\\-])(?:1080[pi]?|fhd|1920x1080|4k|2160[pi]?|uhd|3840x2160)(?:[\\s\\)\\]_.,\\-0-9]|$))",
-      "imageURL": "https://files.catbox.moe/5buh6e.png",
+      "imageURL": "https://raw.githubusercontent.com/LaughingStorm-cloud/ColorfulAndConcise/refs/heads/main/images/720p.png",
       "tagColor": "#000000", "borderColor": "#FF7300", "textColor": "#FFFFFF", "tagStyle": "bordered", "type": "filter"
     },
     {
